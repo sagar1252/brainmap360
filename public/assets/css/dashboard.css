@@ -1,0 +1,71 @@
+/* General body */
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #b61213, #000000);
+    color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Dashboard container */
+.admin-dashboard {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+/* Logo */
+.logo-container {
+    margin-bottom: 50px;
+}
+
+.logo-container .logo {
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+/* Menu Cards */
+.dashboard-menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.menu-card {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 25px 40px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.menu-card:hover {
+    background-color: #b61213;
+    transform: scale(1.05);
+}
+
+/* Logout card special */
+.menu-card.logout {
+    background-color: #000;
+    color: #fff;
+}
+
+.menu-card.logout:hover {
+    background-color: #b61213;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .dashboard-menu {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu-card {
+        padding: 20px;
+        font-size: 16px;
+    }
+}
